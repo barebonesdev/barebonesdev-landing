@@ -5,6 +5,7 @@ A simple, modern static landing site for **BareBones Dev**, showcasing our apps:
 - **Power Planner** — homework planner for students ([powerplanner.net](https://powerplanner.net/))
 - **Auto Assistant** — car maintenance tracker ([Microsoft Store](https://apps.microsoft.com/detail/9wzdncrdf53v))
 - **WA Driver License Appointment Finder** — has its own dedicated landing page and privacy policy under `apps/wa-driver-license-appointment-finder/` ([Microsoft Store](https://apps.microsoft.com/detail/9NKWLWTKP0L4))
+- **Modern File Picker** — Chrome extension with a dedicated landing page and privacy policy under `apps/modern-file-picker/`; brings file sources together with local format conversions
 - **Roam Apps** — outdoor adventure app suite ([roamapps.com](https://roamapps.com/))
 
 ## Structure
@@ -12,6 +13,9 @@ A simple, modern static landing site for **BareBones Dev**, showcasing our apps:
 ```
 index.html                                        Home page
 support.html                                      Support page
+apps/modern-file-picker/
+  index.html                                       Extension landing page
+  privacy.html                                      Privacy policy
 apps/wa-driver-license-appointment-finder/
   index.html                                       App landing page
   privacy.html                                      Privacy policy
@@ -19,6 +23,7 @@ assets/
   css/styles.css                                    Shared styles
   js/main.js                                         Mobile nav toggle
   img/favicon.svg                                    Favicon / logo mark
+  img/modern-file-picker.png                          Extension icon
 .nojekyll                                            Disables Jekyll processing on GitHub Pages
 ```
 
@@ -37,4 +42,5 @@ Since the site uses relative links throughout, it works whether it's hosted at t
 ## Updating content
 
 - To add a new app card, copy an `.app-card` block in `index.html` and update the icon, copy, and link.
+- Modern File Picker is not published yet. Once published, replace its "Coming soon" message with an install link to `https://chromewebstore.google.com/detail/ncpgpicjgdaidlhflcokbblehpebkeoi`.
 
