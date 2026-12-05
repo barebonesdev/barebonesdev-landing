@@ -5,7 +5,7 @@ A simple, modern static landing site for **BareBones Dev**, showcasing our apps:
 - **Power Planner** — homework planner for students ([powerplanner.net](https://powerplanner.net/))
 - **Auto Assistant** — car maintenance tracker ([Microsoft Store](https://apps.microsoft.com/detail/9wzdncrdf53v))
 - **WA Driver License Appointment Finder** — has its own dedicated landing page and privacy policy under `apps/wa-driver-license-appointment-finder/` ([Microsoft Store](https://apps.microsoft.com/detail/9NKWLWTKP0L4))
-- **Modern File Picker** — Chrome extension with a dedicated landing page and privacy policy under `apps/modern-file-picker/`; brings file sources together with local format conversions
+- **Modern File Picker** — Chrome extension with a dedicated landing page, privacy policy, and terms of service under `apps/modern-file-picker/`; brings file sources together with local format conversions
 - **Roam Apps** — outdoor adventure app suite ([roamapps.com](https://roamapps.com/))
 
 ## Structure
@@ -16,6 +16,7 @@ support.html                                      Support page
 apps/modern-file-picker/
   index.html                                       Extension landing page
   privacy.html                                      Privacy policy
+  terms.html                                        Terms of service
 apps/wa-driver-license-appointment-finder/
   index.html                                       App landing page
   privacy.html                                      Privacy policy
