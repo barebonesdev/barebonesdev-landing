@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Modern File Picker</title>
-  <meta name="description" content="Modern File Picker accesses only Google Photos you select. Google user data is processed and stored locally, not shared by the Extension, and deleted when you uninstall it." />
+  <meta name="description" content="Modern File Picker accesses only the media items you select via the Google Photos Picker API, processes data locally in your browser, and complies with the Google API Services User Data Policy." />
   <link rel="icon" type="image/png" href="../../assets/img/modern-file-picker.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,20 +37,72 @@
         <a href="index.html" class="back-link">← Back to Modern File Picker</a>
         <div class="prose">
           <h1>Privacy Policy</h1>
-          <p class="updated">Last updated: December 10, 2026</p>
+          <p class="updated">Last updated: December 12, 2026</p>
 
           <p>
-            This Privacy Policy describes how Modern File Picker ("the Extension") handles information
-            when you use it. Modern File Picker is a Chrome extension developed by BareBones Dev that
-            enhances the browser's native file picker.
+            This Privacy Policy describes how Modern File Picker ("the Extension" or "the App")
+            handles information when you use it. Modern File Picker is a Chrome extension developed by
+            BareBones Dev that enhances the browser's native file picker.
+          </p>
+
+          <h2>Google User Data Access, Use, and Limited Use</h2>
+          <p>
+            Google Photos integration in Modern File Picker is optional and uses only the
+            <strong>Google Photos Picker API</strong>
+            (<code>https://www.googleapis.com/auth/photospicker.mediaitems.readonly</code>). When you
+            choose to use this feature and authorize access on Google's consent screen:
+          </p>
+          <ul>
+            <li>
+              <strong>Specific Google user data accessed:</strong> Modern File Picker accesses only
+              the specific photos or videos you explicitly select inside Google's Picker interface
+              during that session. Specifically, the Extension receives the temporary download URLs,
+              file contents, filenames, MIME types, creation timestamps, and media dimensions of
+              your selected items, along with the short-lived OAuth access token required to fetch
+              those selected items. Modern File Picker cannot view, search, or list your broader
+              Google Photos library, albums, or account profile details.
+            </li>
+            <li>
+              <strong>How Google user data is used:</strong> Selected Google Photos media items are
+              used strictly to display previews inside the file picker, perform optional local file
+              format conversions you initiate (such as converting HEIC/HEIF to JPEG/PNG), and
+              attach or upload the chosen file to the target website at your explicit direction.
+            </li>
+            <li>
+              <strong>Sharing and transfer of Google user data:</strong> BareBones Dev does not sell,
+              rent, trade, or transfer Google user data to any third parties, except to the specific
+              website into which you choose to insert or upload the selected file (where that
+              website's own privacy practices apply), or when required by applicable law.
+            </li>
+            <li>
+              <strong>Storage, protection, retention, and deletion:</strong> All Google user data
+              and session tokens are processed and stored exclusively in local browser storage on
+              your device and are never transmitted to or stored on BareBones Dev servers. Your data
+              remains protected by your browser's and operating system's local security controls.
+              Locally cached items are retained on your device until you clear your browser/extension
+              storage or uninstall Modern File Picker, and you can revoke the Extension's Google
+              Photos Picker authorization at any time via your
+              <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account permissions</a>.
+            </li>
+          </ul>
+          <p>
+            Modern File Picker's use and transfer of information received from Google APIs adheres to
+            the
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+            including the Limited Use requirements. Specifically, BareBones Dev does
+            <strong>not</strong> use Google user data to serve advertisements (including retargeted or
+            personalized ads), sell data to data brokers, allow humans to read your Google user data
+            (except with your explicit consent for support or where required for security or legal
+            compliance), or use Google user data to train generalized artificial intelligence or
+            machine learning models.
           </p>
 
           <h2>No User Information or Telemetry Collection</h2>
           <p>
-            BareBones Dev does not collect user information or telemetry through the Extension.
-            The Extension does not include analytics, advertising, or tracking services.
-            There is no Modern File Picker account, and no sign-in is required to use the Extension.
-            Signing in to Google Photos is optional and only needed if you choose to use that feature.
+            Outside of the optional Google Photos Picker feature described above, BareBones Dev does
+            not collect user information or telemetry through Modern File Picker. The Extension does
+            not include analytics, advertising, or tracking services. No BareBones Dev account is
+            required to use the Extension.
           </p>
 
           <h2>Files and Local Storage</h2>
@@ -60,73 +112,43 @@
             by BareBones Dev. Your files are not sent to BareBones Dev.
           </p>
           <p>
-            When you insert a file into a website and upload or submit it, that website receives the file
-            and handles it according to its own privacy practices.
+            When you insert a file into a website and upload or submit it, that website receives the
+            file and handles it according to its own privacy practices.
           </p>
 
           <h2>Local File Conversions</h2>
           <p>
-            Compatible HEIC and HEIF photos, PNG images, PDF documents, and SVG images can be converted
-            into formats accepted by the website. Conversions happen locally in your browser.
-            Your files are not sent to a separate conversion service.
+            Compatible HEIC and HEIF photos, PNG images, PDF documents, and SVG images can be
+            converted into formats accepted by the website. Conversions happen locally in your
+            browser. Your files are not sent to a separate conversion service.
           </p>
 
           <h2>Optional Downloads Access</h2>
           <p>
             Downloads access is optional. If you enable it, the Extension lets you search and select
-            your downloads in the picker. Download information is not collected by or sent to BareBones Dev.
+            your downloads in the picker. Download information is not collected by or sent to
+            BareBones Dev.
           </p>
 
           <h2>Clipboard Access</h2>
           <p>
-            Your clipboard is read only when you paste, such as by pressing Ctrl+V or ⌘+V.
-            The Extension does not monitor your clipboard in the background or send clipboard contents
-            to BareBones Dev.
-          </p>
-
-          <h2>Google Photos Access and Use</h2>
-          <p>
-            Google Photos access is optional. If you choose to use this feature, the Extension accesses
-            only the photos you select in Google Photos. It uses those selected photos to display and
-            provide them in the file picker. It does not access other photos. Signing in with Google is
-            only for this feature and does not create a Modern File Picker account.
-          </p>
-
-          <h2>Sharing of Google User Data</h2>
-          <p>
-            We do not sell, share, transfer, or disclose Google user data to BareBones Dev or other third
-            parties. If you choose to insert or upload a selected photo to a website, the photo is sent
-            to that website at your direction, and that website's privacy practices apply.
-          </p>
-
-          <h2>Data Protection</h2>
-          <p>
-            Selected photos are processed and stored only in local browser storage on your device.
-            The Extension does not send Google user data to BareBones Dev or store it on our servers.
-            The data remains subject to your device and browser's security controls.
-          </p>
-
-          <h2>Retention and Deletion</h2>
-          <p>
-            The Extension retains Google user data only on your device and does not keep a separate copy
-            elsewhere. You can delete the locally stored data by uninstalling the Extension.
-          </p>
-          <p>
-            Your use of Google Photos is also governed by
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+            Your clipboard is read only when you paste, such as by pressing Ctrl+V or ⌘+V. The
+            Extension does not monitor your clipboard in the background or send clipboard contents to
+            BareBones Dev.
           </p>
 
           <h2>Your Choices</h2>
           <p>
-            You can enable or disable the picker for individual websites. Choose Browse all files…
-            to use your usual system dialog, or hold Alt while clicking an upload field to bypass the
+            You can enable or disable the picker for individual websites. Choose Browse all files… to
+            use your usual system dialog, or hold Alt while clicking an upload field to bypass the
             Extension. Downloads access and Google Photos sign-in remain optional.
           </p>
 
           <h2>Children's Privacy</h2>
           <p>
-            BareBones Dev does not collect user information through the Extension from anyone,
-            including children.
+            BareBones Dev does not knowingly collect personal information from children. Your use of
+            Google Photos is also governed by
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
           </p>
 
           <h2>Changes to This Policy</h2>
