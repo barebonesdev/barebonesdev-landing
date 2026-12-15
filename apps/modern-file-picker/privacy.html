@@ -37,7 +37,7 @@
         <a href="index.html" class="back-link">← Back to Modern File Picker</a>
         <div class="prose">
           <h1>Privacy Policy</h1>
-          <p class="updated">Last updated: December 12, 2026</p>
+          <p class="updated">Last updated: December 14, 2026</p>
 
           <p>
             This Privacy Policy describes how Modern File Picker ("the Extension") handles information
@@ -117,7 +117,8 @@
               <strong>Storage, protection, retention, and deletion:</strong> All Google user data
               and session tokens are processed and stored exclusively in local browser storage on
               your device and are never transmitted to or stored on BareBones Dev servers. Your data
-              remains protected by your browser's and operating system's local security controls.
+              is protected using the mechanisms described in
+              <a href="#data-protection">Data Protection and Security</a> below.
               Locally cached items are retained on your device until you clear your browser/extension
               storage or uninstall Modern File Picker, and you can revoke the Extension's Google
               Photos Picker authorization at any time via your
@@ -134,6 +135,35 @@
             (except with your explicit consent for support or where required for security or legal
             compliance), or use Google user data to train generalized artificial intelligence or
             machine learning models.
+          </p>
+
+          <h2 id="data-protection">Data Protection and Security</h2>
+          <p>
+            The Extension uses the following mechanisms to protect sensitive data, including your
+            files, selected Google Photos media and metadata, and OAuth access tokens:
+          </p>
+          <ul>
+            <li>
+              <strong>Encryption in transit:</strong> All Google OAuth, Google Photos API, and
+              media-download requests use HTTPS/TLS to encrypt data in transit between your browser
+              and Google's services.
+            </li>
+            <li>
+              <strong>On-device processing and storage:</strong> Files, Google user data, and access
+              tokens are processed and stored locally on your device, not on BareBones Dev servers.
+              File format conversions also run locally, without sending files to a separate
+              conversion service.
+            </li>
+            <li>
+              <strong>Browser-enforced storage isolation:</strong> The Extension uses private
+              extension storage protected by the browser's isolation controls, which restrict other
+              websites and extensions from directly accessing that storage. Data stored on your
+              device also relies on your browser's and operating system's local security controls.
+            </li>
+          </ul>
+          <p>
+            When you choose to insert or upload a file into a website, that website receives the file
+            and is responsible for protecting it under its own privacy and security practices.
           </p>
 
           <h2>Your Choices</h2>
